@@ -1,16 +1,16 @@
-# global_state
+# 🧠 Global State - POS Droguería (GetX)
 
-A new Flutter project.
+## 🔐 Login de Acceso
 
-## Getting Started
+El proyecto incluye un login básico para demostrar el manejo de estado global con GetX.
 
-This project is a starting point for a Flutter application.
+**Credenciales de prueba:**
 
-A few resources to get you started if this is your first Flutter project:
+- 👤 **Usuario:** admin  
+- 🔑 **Contraseña:** 1234  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🎯 ¿Por qué incluir Login?
+
+El login me permite demostrar estado global porque el usuario autenticado se guarda en un controlador accesible desde toda la aplicación, lo que permite compartir la sesión y controlar el acceso a las pantallas sin necesidad de pasar datos manualmente entre widgets.
