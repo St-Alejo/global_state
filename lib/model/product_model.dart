@@ -7,9 +7,7 @@ class Product {
   final double price;
   int stock;
 
-  /// URL de la imagen del producto.
-  /// Ejemplo: 'https://tu-servidor.com/imagenes/acetaminofen.png'
-  /// Déjalo en null para mostrar el ícono por defecto.
+
   final String? imageUrl;
 
   Product({
