@@ -1,16 +1,7 @@
 # global_state
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+El proyecto tiene un login y los datos son 
+User: admin
+Password: 1234
+#Porque?
+El login me permite demostrar estado global porque el usuario autenticado se guarda en un controlador accesible desde toda la aplicación, lo que permite compartir la sesión y controlar el acceso a las pantallas sin necesidad de pasar datos manualmente entre widgets.
